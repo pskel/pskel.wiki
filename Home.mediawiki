@@ -1,10 +1,10 @@
-### A basic example: Game of Life
+# A basic example: Game of Life
 
 In this example we will implement in PSkel the Conway's Game of Life (https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). The Game of Life is a cellular automaton that simulates a very basic artificial life, besides also representing a very basic cellular computation model.
 
 In the following sections we describe the implementation using PSkel.
 
-##### The basic data structure
+## The basic data structure
 
 The basic data structure for representing the data that will be processed in parallel are: Array, Array2D, Array3D.
 
@@ -21,7 +21,7 @@ or read the value from a given entry
 ```C++
 int value = inputGrid(heightIndex, widthIndex);
 ```
-##### Defining the stencil computation
+## Defining the stencil computation
 
 The current version of PSkel expects the used to implement a prototype function offered by the framework, a function called stencilKernel, inside the PSkel namespace.
 
@@ -39,15 +39,15 @@ namespace PSkel{
 }
 ```
 
-##### The neighborhood mask
+## The neighborhood mask
 
 The neighborhood mask represents the offsets for acessing each element of the neighborhood for a central (also known as seed) element. For the Game of Life simulation, we use the Moore neighborhood with eight neighboors (i.e., range one).
 
-##### Running the stencil computation on GPU
+## Running the stencil computation on GPU
 
 The runIterativeAutoGPU funcion calls the stencilKernel on GPU for a given number of iterations, handling most part of the execution environment, including handling input data which is larger than the GPU's memory size, data transfer and synchronization.
 
-##### The complete game of life application implemented using PSkel
+## The complete game of life application implemented using PSkel
 
 ```C++
 #include <stdio.h>
