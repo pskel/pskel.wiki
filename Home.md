@@ -1,6 +1,6 @@
 ## A basic example: Game of Life
 
-In this example we will implement in PSkel the Conway's Game of Life (https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). The Game of Life is a cellular automaton that simulates a very basic artificial life, besides also representing a very basic cellular computation model.
+In this example we will implement in PSkel the [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). The Game of Life is a cellular automaton that simulates a very basic artificial life, besides also representing a very basic cellular computation model.
 
 In the following sections we describe the implementation using PSkel.
 
@@ -41,7 +41,7 @@ namespace PSkel{
 
 ### The neighborhood mask
 
-The neighborhood mask represents the offsets for acessing each element of the neighborhood for a central (also known as seed) element. For the Game of Life simulation, we use the Moore neighborhood with eight neighboors (i.e., range one).
+The neighborhood mask represents the offsets for acessing each element of the neighborhood for a central (also known as seed) element. For the Game of Life simulation, we use the [Moore neighborhood](https://en.wikipedia.org/wiki/Moore_neighborhood) with eight neighboors (i.e., range one).
 
 ### Running the stencil computation on GPU
 
