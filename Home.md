@@ -47,10 +47,10 @@ The neighborhood mask represents the offsets for acessing each element of the ne
 
 The Moore neighborhood of range one has eight neighbors in total, similar to the concept of 8-connected neighbors in computer graphics. The following code creates a 2-dimensional mask with eight elements (index from 0 to 7), defining the vertical and horizontal displacement required for accessing each neighbor for a given input cell.
 ```C++
-        Mask2D<int> mask(8);
-        mask.set(0,-1,-1);      mask.set(1,-1,0);       mask.set(2,-1,1);
-        mask.set(3,0,-1);                               mask.set(4,0,1);
-        mask.set(5,1,-1);       mask.set(6,1,0);        mask.set(7,1,1);
+Mask2D<int> mask(8);
+mask.set(0,-1,-1);      mask.set(1,-1,0);       mask.set(2,-1,1);
+mask.set(3,0,-1);                               mask.set(4,0,1);
+mask.set(5,1,-1);       mask.set(6,1,0);        mask.set(7,1,1);
 ```
 
 ### Running the stencil computation on GPU
