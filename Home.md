@@ -2,6 +2,12 @@
 
 In this example we will implement in PSkel the [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). The Game of Life is a cellular automaton that simulates a very basic artificial life, besides also representing a very basic cellular computation model.
 
+At each step in time, the following transitions occur:
+* Any live cell with fewer than two live neighbors dies, as if caused by under-population.
+* Any live cell with two or three live neighbors lives on to the next generation.
+* Any live cell with more than three live neighbors dies, as if by overcrowding.
+* Any dead cell with exactly three live neighbors becomes a live cell, as if by reproduction.
+
 In the following sections we describe the implementation using PSkel.
 
 ### The basic data structure
@@ -25,7 +31,7 @@ int value = inputGrid(heightIndex, widthIndex);
 
 The current version of PSkel expects the used to implement a prototype function offered by the framework, a function called stencilKernel, inside the PSkel namespace.
 
-For this example, the stencilKernel executes a single iteration of the Game of Life simulation, for a given input element index, namely, h and w.
+For this example, the stencilKernel executes a single iteration of the Game of Life simulation, for a given input element index, namely, h and w. The kernel computes the next state (live or dead) for the given input cell based on the state of its neighbors.
 
 ```C++
 namespace PSkel{
