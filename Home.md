@@ -112,3 +112,13 @@ int main(int argc, char **argv){
         return 0;
 }
 ```
+
+
+### Compiling the source code for GPU
+
+In order to compile the Game of Life application, you must use the NVIDIA C Compiler (nvcc) in addition to: OpenMP, [GAlib](http://lancet.mit.edu/ga/) (Library of Genetic Algorithms).
+
+A very basic compilation command should look like the following:
+```
+nvcc gol.cu -o gol -Xcompiler -fopenmp -lcuda -lga
+```
