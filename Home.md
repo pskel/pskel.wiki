@@ -43,6 +43,16 @@ namespace PSkel{
 
 The neighborhood mask represents the offsets for acessing each element of the neighborhood for a central (also known as seed) element. For the Game of Life simulation, we use the [Moore neighborhood](https://en.wikipedia.org/wiki/Moore_neighborhood) with eight neighboors (i.e., range one).
 
+![](http://comcute.eti.pg.gda.pl/wp-content/uploads/2012/12/image9_1.png)
+
+The Moore neighborhood of range one has eight neighbors in total, similar to the concept of 8-connected neighbors in computer graphics. The following code creates a 2-dimensional mask with eight elements (index from 0 to 7), defining the vertical and horizontal displacement required for accessing each neighbor for a given input cell.
+```C++
+        Mask2D<int> mask(8);
+        mask.set(0,-1,-1);      mask.set(1,-1,0);       mask.set(2,-1,1);
+        mask.set(3,0,-1);                               mask.set(4,0,1);
+        mask.set(5,1,-1);       mask.set(6,1,0);        mask.set(7,1,1);
+```
+
 ### Running the stencil computation on GPU
 
 The runIterativeAutoGPU funcion calls the stencilKernel on GPU for a given number of iterations, handling most part of the execution environment, including handling input data which is larger than the GPU's memory size, data transfer and synchronization.
