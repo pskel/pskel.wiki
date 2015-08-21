@@ -29,7 +29,7 @@ int value = inputGrid(heightIndex, widthIndex);
 ```
 ### Defining the stencil computation
 
-The current version of PSkel expects the used to implement a prototype function offered by the framework, a function called stencilKernel, inside the PSkel namespace.
+The current version of PSkel expects the user to implement a prototype function offered by the framework, a function called stencilKernel, inside the PSkel namespace.
 
 For this example, the stencilKernel executes a single iteration of the Game of Life simulation, for a given input element index, namely, h and w. The kernel computes the next state (live or dead) for the given input cell based on the state of its neighbors.
 
