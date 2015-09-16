@@ -1,4 +1,4 @@
-´´´C++
+``
 #include <stdio.h>
 
 int main(){
@@ -35,4 +35,4 @@ int main(){
         free(vec);
         //free the GPU memory space
 }
-´´´
+``
